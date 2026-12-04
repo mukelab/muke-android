@@ -1,6 +1,6 @@
 # muke-android
 
-木刻（[muke](https://github.com/xxyangyoulin/muke)）的 Android 原生客户端，Kotlin + Jetpack Compose 实现。
+木刻（[muke](https://github.com/mukeelab/muke)）的 Android 原生客户端，Kotlin + Jetpack Compose 实现。
 
 后端通过 `/api/v1` 提供接口，路径、方法与传输模型以 OpenAPI 契约为唯一来源。`contracts/` 与 `scripts/generate-clients.py` 在本仓库和服务端仓库各存一份；修改契约后需在两个仓库分别运行生成并同步提交。
 
