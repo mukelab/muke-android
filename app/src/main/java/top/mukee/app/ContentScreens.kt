@@ -170,7 +170,7 @@ fun Detail(vm: MukeViewModel,item: JsonObject) {
 
 @Composable
 fun Composer(vm: MukeViewModel,editor: Editor) {
-    val article=editor.operation==ApiContract.saveArticles
+    val article=editor.operation==ApiContract.saveArticle
     val newPost=!article && editor.fixed["id"].text()=="0"
     val initial=if(newPost)vm.postDraft else editor.initial
     var content by rememberSaveable(editor){mutableStateOf(initial["content"].text())}

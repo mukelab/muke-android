@@ -40,7 +40,7 @@ fun MukeApp(vm: MukeViewModel) {
     }
     val nested=vm.editor!=null || vm.detail!=null || vm.plugin!=null || vm.manageSection.isNotEmpty() || vm.revisions!=null || vm.logText!=null
     val secondary=vm.screen in listOf("个人主页","书签","草稿","设置")
-    val composing=vm.editor?.operation in listOf(ApiContract.savePosts,ApiContract.saveArticles)
+    val composing=vm.editor?.operation in listOf(ApiContract.savePost,ApiContract.saveArticle)
     BackHandler(drawer.isOpen || nested || secondary) { if(drawer.isOpen)scope.launch{drawer.close()}else vm.back() }
     ModalNavigationDrawer(drawerState=drawer,gesturesEnabled=vm.signedIn && !nested,drawerContent={
         ModalDrawerSheet(Modifier.width(300.dp),drawerContainerColor=MaterialTheme.colorScheme.background) {
