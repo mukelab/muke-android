@@ -71,6 +71,10 @@ object ApiContract {
     val syncComments = Operation("POST", "/api/v1/comments/sync", "image")
     val downloadSite = Operation("GET", "/api/v1/export/archive", "image")
     val updateComment = Operation("PATCH", "/api/v1/comments/{id}", "image")
+    val managePluginRecords = Operation("POST", "/api/v1/plugins/{pluginId}/records", "image")
+    val listTrash = Operation("GET", "/api/v1/trash", "image")
+    val restoreTrashItem = Operation("POST", "/api/v1/trash/{kind}/{id}/restore", "image")
+    val deleteTrashItem = Operation("DELETE", "/api/v1/trash/{kind}/{id}", "image")
 }
 
 @Serializable
